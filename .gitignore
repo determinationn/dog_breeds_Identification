@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Lock files
+# It's generally recommended to commit `package-lock.json` if you want to ensure
+# consistent dependencies across environments. However, this project has multiple
+# lock files, so they are ignored for now. You might want to adjust this.
+package-lock.json
+
+# Environment variables - contains secrets
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large data and model files
+*.pt
+*.h5
+*.zip
+*.sql
+
+# Build outputs & logs
+.next/
+runs/
+results/
+uploads/
+
+# Potentially sensitive personal notes
+Pet/整理狗_data/
+
+# Temporary files
+tempCodeRunnerFile.py
+wrong.png
+
+# OS-generated files
+.DS_Store
+Thumbs.db
